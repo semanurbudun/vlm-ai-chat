@@ -1,0 +1,15 @@
+# Semanur Büdün - 28.09.2026
+
+# AI Image Chat - Python bağımlılıkları
+#
+# NOT: Ollama için ayrı bir Python paketi GEREKMEZ; modeller yerel
+# Ollama sunucusuna (http://localhost:11434) HTTP üzerinden çağrılır.
+# Ollama'nın kendisi kurulu ve çalışıyor olmalıdır:
+#   https://ollama.com  ->  ollama pull qwen2.5vl:3b  ->  ollama pull qwen3:8b
+#
+# yolo11n.pt (YOLO11n ağırlıkları) projeyle birlikte gelir; eksikse
+# ultralytics ilk çalıştırmada otomatik indirir.
+
+ultralytics>=8.3.0      # YOLO11n nesne tespiti
+requests>=2.31.0        # Ollama API, görsel indirme, web sayfası istekleri
+beautifulsoup4>=4.12.0  # Web sayfalarından ana metin çıkarma
